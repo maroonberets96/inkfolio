@@ -129,3 +129,7 @@ To bump the version before building a release, update the version string in `sou
 
 - [pdf.js](https://mozilla.github.io/pdf.js/) v4.10.38 — Apache License 2.0 (`source/vendor/pdfjs-LICENSE.txt`)
 - [pdf-lib](https://pdf-lib.js.org/) v1.17.1 — MIT License (`source/vendor/pdf-lib-LICENSE.md`)
+
+---
+
+Designed & built by [Yafa Studio](https://yafastudio.com)
