@@ -1,0 +1,12 @@
+build/
+dist/
+*.spec
+*.exe
+source/payload.zip
+source/build/
+__pycache__/
+*.pyc
+InkFolio.html
+.venv/
+venv/
+.env
